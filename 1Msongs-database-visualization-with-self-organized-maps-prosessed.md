@@ -3,13 +3,17 @@
 
 ## Table of contest
 
-*
-*
-*
-*
-*
-*
- 
+* Introduction
+* Service decription
+    
+* Customer journey
+* General requirements
+* General description
+1.1 Principle functionalities
+    1.2 Product and used environment
+    1.3 Term,description,
+    1.4 source
+* 
 
 ### Introduction
 
@@ -30,11 +34,11 @@ This project target is to classify and visualize 1 mllion song database with GPU
 
 | Id | Requirement discrip | Category | Resp.person |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | reguirement? | What sub-area | Who | 
-| GENREQ002 | reguirement? | What sub-area | Who |
-| GENREQ003 | reguirement? | What sub-area | Who |
-| GENREQ004 | reguirement? | What sub-area | Who |
-| GENREQ005 | reguirement? | What sub-area | Who |
+| GENREQ001 | requirement? | What sub-area | Who | 
+| GENREQ002 | requirement? | What sub-area | Who |
+| GENREQ003 | requirement? | What sub-area | Who |
+| GENREQ004 | requirement? | What sub-area | Who |
+| GENREQ005 | requirement? | What sub-area | Who |
 
 
 
@@ -54,6 +58,7 @@ SOM visualization example
 
 ## Functional Requirements
 
+![](https://www.musicmotion.com/images/3292_l.jpg)
 
 | Id | Requirement discrip | Category | Resp.person |
 |:-:|:-:|:-:|:-:|
