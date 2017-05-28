@@ -1,4 +1,4 @@
-###   ****Requirement ****Specification
+###   Requirements & Specification
 
 
 ## Table of contest
@@ -7,7 +7,7 @@
 
 ## Introduction
 
-SOM used with 1Msong data
+Self Organized Maps in 1Msong data
 
 
 ### Service description
@@ -15,7 +15,6 @@ SOM used with 1Msong data
 
 ## Customer Journey
 
-Sed ut perspiciatis unde o
 
 
 ## General Requirements
@@ -139,7 +138,7 @@ qui d
 ### Deployment diagram
 
 
-![](https://2s7gjr373w3x22jf92z99mgm5w-wpengine.netdna-ssl.com/wp-content/uploads/2017/01/Kinetica_1.png)
+![](https://www.kinetica.com/wp-content/uploads/2016/07/conerge.png)
 
 ![](https://2s7gjr373w3x22jf92z99mgm5w-wpengine.netdna-ssl.com/wp-content/uploads/2017/01/Kinetica_1.png)
 
@@ -148,7 +147,8 @@ qui d
 
 ### Maintenance
 
-| Id | 
+| Id | ----
+
 ### Database ER-diagram
 
 
@@ -177,10 +177,10 @@ qui d
 
 ### Documents,standarts,resources
 
-qui
 
 
-*Lähteet*
+
+*Source*
 
 | ID | Source | Description| Link | 
 |:-:|:-:|:-:|:-:| 
