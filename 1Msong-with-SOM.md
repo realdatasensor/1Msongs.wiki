@@ -38,7 +38,11 @@ Sed ut perspiciatis unde o
 
 SOM map from 1 milloin song database
 
+A sample from the Million Song Dataset
+
 ![](https://cdn.arstechnica.net/milliontrack.jpg)
+
+SOM visualization example
 
 ![](https://i1.wp.com/shanelynn.ie/wp-content/uploads/2014/01/SOM.png?resize=389%2C220)
 
@@ -146,7 +150,7 @@ qui d
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](https://https://i.stack.imgur.com/B7KhK.png)
 
 
 # Testing requirements
@@ -177,7 +181,7 @@ qui
 
 | ID | Source | Description| Link | 
 |:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
+| Id0 | Wikipedia | Fucntional requirements |   https://en.wikipedia.org/wiki/Functional_requirement
 - | 
 | - | -  | - | 
 | - | -  | - | 
