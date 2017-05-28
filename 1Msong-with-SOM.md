@@ -138,7 +138,10 @@ qui d
 
 ### Deployment diagram
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+
+![](https://2s7gjr373w3x22jf92z99mgm5w-wpengine.netdna-ssl.com/wp-content/uploads/2017/01/Kinetica_1.png)
+
+![](https://2s7gjr373w3x22jf92z99mgm5w-wpengine.netdna-ssl.com/wp-content/uploads/2017/01/Kinetica_1.png)
 
 
 # Architecture requirements
@@ -150,7 +153,7 @@ qui d
 
 
 
-![](https://https://i.stack.imgur.com/B7KhK.png)
+![](https://i.stack.imgur.com/B7KhK.png)
 
 
 # Testing requirements
