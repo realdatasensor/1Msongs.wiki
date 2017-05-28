@@ -36,7 +36,9 @@ Sed ut perspiciatis unde o
 
 ## General discription
 
-SOM map
+SOM map from 1 milloin song database
+
+![](https://cdn.arstechnica.net/milliontrack.jpg)
 
 ![](https://i1.wp.com/shanelynn.ie/wp-content/uploads/2014/01/SOM.png?resize=389%2C220)
 
@@ -56,11 +58,24 @@ S
 
 ## Non Functional Requirements
 
-GPU,cloud,
-database 
+Exaple:
+    Performance – Response Time, Throughput, Utilization, Static Volumetric..
+    Scalability
+    Capacity
+    Availability
+    Reliability
+    Recoverability
+    Maintainability
+    Security
+    Regulatory
+    Manageability
+    Usability
+    Interoperability...
+
 
 ### Performance
 
+# Example 
 
 | Id | Requirement discrip | Category | Resp.person |
 |:-:|:-:|:-:|:-:|
@@ -70,19 +85,19 @@ database
 | REQP004 | requirement? | Performance | Who |
 | REQP005 | requirement? | Performance | Who |
 
-
+# Example
 
 ### Reliability
 
-
+Need ?
 
 ### Security
 
-qui
+Need ?
 
 ### User interface
 
-qui dolorem
+Description of UI fuctionalities
 
 
 ## MockUp-prototype
@@ -94,11 +109,9 @@ qui dolorem
 
 ## Features
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+qui d
 
-| Ominaisuus | Prioriteetti | Muuta |
+| Feature | Priority | Other|
 | :-: | :-: | :-: |
 | [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
@@ -110,15 +123,12 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 
 
-## Julkaisun suunnitelma
+## Release
 
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
+| Time + Feature | Description | Resp | Priority |
 |:-:|:-:|:-:|:-:|
 | 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
+|
 
 # Architecture 
 
@@ -131,32 +141,23 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ### Maintenance
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
+| Id | 
 ### Database ER-diagram
 
-ER-kaavio
+
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Testing requirements
 
-### Testattavuus
+### Test ability
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Requirement description | Category | Resp.person |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| REQ00x | Requirement ? | Ability to test | Who  | 
+| REQ00x | Requirement ? | Ability to test | Who  |
+| REQ00x | Requirement ? | Ability to test | Who  |
 
 
 
@@ -174,7 +175,7 @@ qui
 
 *Lähteet*
 
-| ID | Lähde | Kuvaus | Linkki | 
+| ID | Source | Description| Link | 
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 - | 
