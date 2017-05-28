@@ -26,11 +26,11 @@ Sed ut perspiciatis unde o
 | Id | Requirement discrip | Category | Resp.person |
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | reguirement? | What sub-area | Who | 
-| GENREQ001 | reguirement? | What sub-area | Who |
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ002 | reguirement? | What sub-area | Who |
+| GENREQ003 | reguirement? | What sub-area | Who |
+| GENREQ004 | reguirement? | What sub-area | Who |
+| GENREQ005 | reguirement? | What sub-area | Who |
+
 
 
 
